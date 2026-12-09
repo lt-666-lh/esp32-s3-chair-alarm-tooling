@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 抓图 / 日志产物
+snap_*.png
+frame_*.png
+*.log
+*.err
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
